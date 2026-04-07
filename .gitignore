@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+*.log
+
+# Arduino build artifacts
+build/
+*.bin
+*.elf
+
+# Model files (add trained .pkl back explicitly if needed)
+*.pkl
+*.joblib
+
+# macOS
+.DS_Store
